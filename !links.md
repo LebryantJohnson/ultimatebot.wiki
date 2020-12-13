@@ -10,7 +10,7 @@ From here we are going to change a few things. On line 15 change website_link to
 
 Next on line 16 instead of `${config.Website_Link}`); make it `${config.blank_Link}`); replacing blank with what you just put in line 15. Repeat these steps on each of the if statements.
 
-For the statements on 27 replace if(config.Website_Link === '-NONE' && config.Store_Link === '-NONE' && config.Twitter_Link === '-NONE') with
+For the statements on line 27 replace if(config.Website_Link === '-NONE' && config.Store_Link === '-NONE' && config.Twitter_Link === '-NONE') with
 
 if(config.blank_Link === '-NONE' && config.blank1_Link === '-NONE' && config.blank2_Link === '-NONE'). Rememer case counts.
 
