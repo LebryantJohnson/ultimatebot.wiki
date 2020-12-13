@@ -1,6 +1,6 @@
 **NOTE THIS GUIDE IS MORE ADVANCED**
 
-This section will cover configuring the links command if you don't like the 3 different links provided. 
+This section will cover configuring the links command if you don't like the 3 different links provided (twitter, store, website). 
 
 Firstly you will need an editor such as [Visual Studio Code](https://code.visualstudio.com/).
 
